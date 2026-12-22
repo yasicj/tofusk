@@ -13,7 +13,8 @@
 ### 1. 近期现行标准电子成绩单样式（现行版）
 新版成绩单（包括 Home Edition 家考版与线下考点版）采用了高度扁平化的视觉结构。它在布局上优化了个人肖像的呈现比例，并在下方深度集成了由算法自动生成的单科得分条形统计图。
 
-<img width="619" height="800" alt="新版托福成绩单样本图片" src="https://github.com/user-attachments/assets/0291aec1-5020-4788-93a4-b61f3e64b49d" />
+<img width="792" height="1024" alt="托福" src="https://github.com/user-attachments/assets/4597e4dc-0ced-45a1-b9b3-d30bcf26a2bd" />
+
 
 
 *图1：遵循扁平化视觉规范的现行托福个人成绩报告单官方样例*
